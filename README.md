@@ -1,44 +1,5 @@
 # 🚀 Getting started with Strapi
 
-"@strapi/plugin-i18n": "4.10.7",
-    "@strapi/plugin-users-permissions": "4.10.7",
-    "@strapi/strapi": "4.10.7",
-    "better-sqlite3": "8.0.1",
-    "pg": "^8.11.0"
-
-
-{
-  "name": "se-factory-strapi",
-  "private": true,
-  "version": "0.1.0",
-  "description": "A Strapi application",
-  "scripts": {
-    "develop": "strapi develop",
-    "start": "strapi start",
-    "build": "strapi build",
-    "strapi": "strapi"
-  },
-  "dependencies": {
-    "@strapi/plugin-i18n": "4.2.2",
-    "@strapi/plugin-users-permissions": "4.2.2",
-    "@strapi/provider-upload-aws-s3": "^4.2.2",
-    "@strapi/strapi": "4.2.2",
-    "better-sqlite3": "7.4.6",
-    "mysql": "^2.18.1",
-    "strapi-plugin-import-export-entries": "^1.6.9"
-  },
-  "author": {
-    "name": "A Strapi developer"
-  },
-  "strapi": {
-    "uuid": "567dff13-8213-44cc-9569-2ba9b000ef27"
-  },
-  "engines": {
-    "node": ">=12.x.x <=16.x.x",
-    "npm": ">=6.0.0"
-  },
-  "license": "MIT"
-}
 
 Strapi comes with a full featured [Command Line Interface](https://docs.strapi.io/developer-docs/latest/developer-resources/cli/CLI.html) (CLI) which lets you scaffold and manage your project in seconds.
 
