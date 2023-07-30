@@ -13,7 +13,9 @@
   "pluginOptions": {},
   "attributes": {
     "name": {
-      "type": "string"
+      "type": "string",
+      "unique": false,
+      "required": true
     },
     "title": {
       "type": "string"
@@ -22,10 +24,12 @@
       "type": "string"
     },
     "youtubeId": {
-      "type": "string"
+      "type": "string",
+      "required": true
     },
     "pdf": {
-      "type": "string"
+      "type": "string",
+      "required": true
     },
     "projectURL": {
       "type": "string"
@@ -36,7 +40,8 @@
       "required": true
     },
     "calendly": {
-      "type": "string"
+      "type": "string",
+      "required": true
     },
     "projectDescription": {
       "type": "text"
@@ -65,7 +70,8 @@
         "FSW",
         "FSD",
         "UIX"
-      ]
+      ],
+      "required": true
     },
     "favoriteBy": {
       "type": "relation",
@@ -92,7 +98,8 @@
       "mappedBy": "students"
     },
     "avatarImage": {
-      "type": "string"
+      "type": "string",
+      "required": true
     }
   }
 }

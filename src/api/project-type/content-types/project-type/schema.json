@@ -12,7 +12,9 @@
   },
   "attributes": {
     "projectType": {
-      "type": "string"
+      "type": "string",
+      "required": true,
+      "unique": true
     },
     "students": {
       "type": "relation",
