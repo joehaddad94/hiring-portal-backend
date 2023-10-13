@@ -66,6 +66,8 @@ module.exports = createCoreController("api::student.student", ({ strapi }) => ({
         };
       }
     }
+    where.published_at = { $ne: null };
+
 
 
     console.log(rest_filters.filters)
