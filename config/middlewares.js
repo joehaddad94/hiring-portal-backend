@@ -1,18 +1,14 @@
 module.exports = [
   "strapi::errors",
+  "strapi::security",
   {
-    name: 'strapi::security',
+    name: 'strapi::cors',
     config: {
-      contentSecurityPolicy: {
-        useDefaults: true,
-        directives: {
-          'connect-src': ["'self'", 'http:', 'https:'],
-          upgradeInsecureRequests: null,
-        },
-      },
-    },
+      enabled: true,
+      headers: '*',
+      origin: ['https://starfish-app-w6nrc.ondigitalocean.app']
+    }
   },
-  "strapi::cors",
   "strapi::poweredBy",
   {
     name: "strapi::session",
