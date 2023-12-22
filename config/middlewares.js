@@ -1,4 +1,5 @@
 module.exports = [
+  "strapi::logger",
   "strapi::errors",
   "strapi::security",
   "strapi::cors",
@@ -9,7 +10,6 @@ module.exports = [
       secure: false,
     },
   },
-  "strapi::logger",
   "strapi::query",
   "strapi::body",
   "strapi::session",
