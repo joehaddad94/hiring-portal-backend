@@ -15,5 +15,5 @@ module.exports = ({ env }) => ({
   app: {
     keys: env.array('APP_KEYS'),
   },
-  // url: env("", "https://starfish-app-w6nrc.ondigitalocean.app/")
+  url: env("", "https://starfish-app-w6nrc.ondigitalocean.app/")
 });
