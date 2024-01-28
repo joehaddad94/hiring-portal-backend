@@ -1017,6 +1017,7 @@ export interface ApiStudentStudent extends Schema.CollectionType {
     >;
     avatarImage: Attribute.String & Attribute.Required;
     backImage: Attribute.Text;
+    priority: Attribute.Integer & Attribute.DefaultTo<1>;
     createdAt: Attribute.DateTime;
     updatedAt: Attribute.DateTime;
     publishedAt: Attribute.DateTime;

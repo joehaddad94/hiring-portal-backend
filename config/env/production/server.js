@@ -3,7 +3,7 @@
 //   // url: env('APP_URL'), // Sets the public URL of the application.
 //   host: env("HOST", "localhost"),
 //   port: env.int("PORT", 1337),
-//   app: { 
+//   app: {
 //     keys: env.array('APP_KEYS')
 //   },
 // });
