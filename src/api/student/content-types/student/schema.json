@@ -103,6 +103,11 @@
     },
     "backImage": {
       "type": "text"
+    },
+    "priority": {
+      "type": "integer",
+      "default": 1,
+      "required": false
     }
   }
 }
