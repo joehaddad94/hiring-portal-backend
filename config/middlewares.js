@@ -9,6 +9,7 @@ module.exports = [
       origin: [
         "https://hiring.sefactory.io",
         "https://se-factory-hiring-portal.vercel.app",
+        "https://stingray-app-wu3ut.ondigitalocean.app/",
       ],
     },
   },
