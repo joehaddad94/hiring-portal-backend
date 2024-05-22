@@ -6,7 +6,10 @@ module.exports = [
     name: "strapi::cors",
     config: {
       headers: "*",
-      origin: ["https://hiring.sefactory.io"],
+      origin: [
+        "https://hiring.sefactory.io",
+        "https://se-factory-hiring-portal.vercel.app",
+      ],
     },
   },
   "strapi::poweredBy",
