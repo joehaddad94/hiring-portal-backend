@@ -11,6 +11,7 @@ module.exports = [
         "https://se-factory-hiring-portal.vercel.app",
         "https://stingray-app-wu3ut.ondigitalocean.app",
         "http://localhost:3000",
+        "http://localhost:1337",
       ],
     },
   },
