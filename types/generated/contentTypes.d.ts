@@ -994,7 +994,8 @@ export interface ApiStudentStudent extends Schema.CollectionType {
       'manyToMany',
       'api::language.language'
     >;
-    bootcamp: Attribute.Enumeration<['FSW', 'FSD', 'UIX']> & Attribute.Required;
+    bootcamp: Attribute.Enumeration<['FSW', 'FSD', 'UIX', 'FSE']> &
+      Attribute.Required;
     favoriteBy: Attribute.Relation<
       'api::student.student',
       'manyToMany',

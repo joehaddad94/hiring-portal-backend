@@ -69,7 +69,8 @@
       "enum": [
         "FSW",
         "FSD",
-        "UIX"
+        "UIX",
+        "FSE"
       ],
       "required": true
     },
